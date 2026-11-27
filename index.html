@@ -1,0 +1,332 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>THPT Lê Duẩn | Thanh xuân dưới mái trường</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+font-family:Arial,sans-serif;
+background:#050d19;color:#edf6ff;
+line-height:1.7;
+}
+:root{--blue:#168ccb;--cyan:#72d5ff;--panel:#0b1e33}
+header{
+position:sticky;top:0;z-index:10;
+background:#061426f2;
+border-bottom:1px solid #25445f;
+padding:15px 6%;
+display:flex;justify-content:space-between;
+align-items:center;
+}
+.logo{font-size:19px;font-weight:bold;color:#fff}
+.logo span{color:var(--cyan)}
+nav{display:flex;gap:22px}
+nav a{color:#d5e9f8;text-decoration:none;font-size:13px}
+nav a:hover{color:var(--cyan)}
+.hero{
+min-height:570px;display:flex;align-items:center;
+padding:70px 9%;position:relative;overflow:hidden;
+background:
+radial-gradient(ellipse at 15% 30%,#12618a88,transparent 40%),
+radial-gradient(ellipse at 80% 20%,#174d7988,transparent 38%),
+linear-gradient(135deg,#030914,#071a32,#020713);
+}
+.hero:after{
+content:"✦  ·  .  ✧  ·  ✦  ·  .  ✧";
+position:absolute;inset:20px;
+color:#7bd8ff44;font-size:30px;
+letter-spacing:35px;line-height:3;
+pointer-events:none;
+}
+.hero-content{position:relative;z-index:1;max-width:750px}
+.tag{color:var(--cyan);letter-spacing:4px;font-size:12px}
+.hero h1{
+font-size:clamp(42px,7vw,75px);
+line-height:1.15;margin:22px 0;
+}
+.hero h1 span{color:var(--cyan)}
+.hero p{color:#b8cde0;max-width:600px}
+.btn{
+display:inline-block;margin-top:25px;
+padding:12px 24px;border-radius:30px;
+background:linear-gradient(120deg,#1479b3,#58cafa);
+color:#041323;text-decoration:none;font-weight:bold;
+}
+section{padding:75px 8%}
+.heading{text-align:center;margin-bottom:40px}
+.heading small{color:var(--cyan);letter-spacing:3px}
+.heading h2{font-size:32px;margin-top:8px}
+.heading p{color:#9eb6cb;margin-top:10px}
+.about{
+display:grid;grid-template-columns:1fr 1fr;
+gap:40px;align-items:center;
+}
+.about-box{
+background:linear-gradient(140deg,#103353,#09182b);
+padding:35px;border:1px solid #31516c;
+border-radius:20px;
+}
+.about-box h3{font-size:25px;color:var(--cyan);margin-bottom:15px}
+.about-box p{color:#c0d3e3;margin-bottom:12px}
+.features{
+display:grid;grid-template-columns:1fr 1fr;
+gap:12px;margin-top:20px;
+}
+.feature{
+padding:15px;background:#102b46;
+border:1px solid #254d6c;border-radius:12px;
+}
+.band{background:#08182a;border-top:1px solid #23445f;border-bottom:1px solid #23445f}
+.cards{
+display:grid;grid-template-columns:repeat(3,1fr);gap:20px;
+}
+.card{
+background:linear-gradient(145deg,#102b46,#091629);
+border:1px solid #294b68;
+border-radius:17px;overflow:hidden;
+transition:.3s;
+}
+.card:hover{transform:translateY(-6px);border-color:var(--cyan)}
+.card-image{
+height:175px;display:grid;place-items:center;
+font-size:55px;
+background:radial-gradient(circle at 50% 20%,#216b9a,#07172b 75%);
+}
+.card-content{padding:22px}
+.card-content small{color:var(--cyan)}
+.card-content h3{margin:8px 0;color:white}
+.card-content p{font-size:13px;color:#a9bfd2}
+.gallery{
+display:grid;grid-template-columns:repeat(3,1fr);gap:15px;
+}
+.gallery div{
+height:190px;border-radius:15px;
+border:1px solid #31516c;
+display:grid;place-items:center;
+font-size:42px;
+background:radial-gradient(circle at 40% 20%,#1b6795,#071426 75%);
+}
+.share{
+max-width:750px;margin:auto;
+background:#0b2037;padding:25px;
+border:1px solid #31516c;border-radius:18px;
+}
+input,textarea{
+width:100%;padding:13px;margin:8px 0;
+background:#061426;color:white;
+border:1px solid #31516c;border-radius:9px;
+font:inherit;
+}
+textarea{height:110px;resize:vertical}
+button{
+padding:12px 22px;border:0;border-radius:25px;
+background:var(--cyan);color:#041323;
+font-weight:bold;cursor:pointer;
+}
+.post{
+background:#102b46;padding:17px;
+margin-top:14px;border-radius:12px;
+border:1px solid #31516c;
+}
+.post p{color:#bcd1e2}
+footer{
+text-align:center;padding:35px 15px;
+background:#020811;border-top:1px solid #25445f;
+color:#91abc1;font-size:13px;
+}
+@media(max-width:750px){
+header{flex-direction:column;gap:12px}
+nav{gap:12px;flex-wrap:wrap;justify-content:center}
+nav a{font-size:11px}
+.hero{min-height:500px;padding:55px 7%}
+section{padding:55px 6%}
+.about{grid-template-columns:1fr}
+.cards{grid-template-columns:1fr}
+.gallery{grid-template-columns:1fr 1fr}
+.gallery div{height:140px}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">✦ THPT <span>LÊ DUẨN</span></div>
+<nav>
+<a href="#home">TRANG CHỦ</a>
+<a href="#about">GIỚI THIỆU</a>
+<a href="#activities">HOẠT ĐỘNG</a>
+<a href="#gallery">HÌNH ẢNH</a>
+<a href="#share">CHIA SẺ</a>
+</nav>
+</header>
+
+<div class="hero" id="home">
+<div class="hero-content">
+<div class="tag">MÁI TRƯỜNG CỦA NHỮNG ƯỚC MƠ</div>
+<h1>Nơi lưu giữ<br><span>thanh xuân.</span></h1>
+<p>
+Chào mừng đến với website Trường THPT Lê Duẩn.
+Nơi kết nối tri thức, lan tỏa những giá trị tốt đẹp
+và lưu giữ những khoảnh khắc đáng nhớ của tuổi học trò.
+</p>
+<a href="#about" class="btn">KHÁM PHÁ NGÔI TRƯỜNG ↗</a>
+</div>
+</div>
+
+<section id="about">
+<div class="heading">
+<small>ABOUT OUR SCHOOL</small>
+<h2>Giới thiệu nhà trường</h2>
+</div>
+<div class="about">
+<div class="about-box">
+<h3>THPT Lê Duẩn</h3>
+<p>
+Trường học không chỉ là nơi tiếp thu kiến thức
+mà còn là nơi nuôi dưỡng ước mơ, rèn luyện nhân cách
+và hình thành những hành trang quý giá cho tương lai.
+</p>
+<p>
+Website được xây dựng nhằm giới thiệu hình ảnh
+nhà trường, các hoạt động học tập, phong trào
+và những kỷ niệm đẹp của thầy cô, học sinh.
+</p>
+</div>
+<div>
+<h2>Tri thức – Bản lĩnh – Ước mơ</h2>
+<p style="color:#a9bfd2;margin-top:15px">
+Mỗi ngày đến trường là một hành trình mới.
+Mỗi hoạt động là một cơ hội để học sinh khám phá
+năng lực và phát triển bản thân.
+</p>
+<div class="features">
+<div class="feature">📚 Học tập</div>
+<div class="feature">🌱 Phát triển</div>
+<div class="feature">🎤 Sáng tạo</div>
+<div class="feature">🤝 Đoàn kết</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="band" id="activities">
+<div class="heading">
+<small>SCHOOL ACTIVITIES</small>
+<h2>Hoạt động học đường</h2>
+<p>Những sắc màu làm nên tuổi trẻ dưới mái trường.</p>
+</div>
+<div class="cards">
+<div class="card">
+<div class="card-image">🎤</div>
+<div class="card-content">
+<small>VĂN NGHỆ</small>
+<h3>Giai điệu tuổi học trò</h3>
+<p>Những tiết mục văn nghệ thể hiện sự tự tin,
+năng động và tài năng của học sinh.</p>
+</div>
+</div>
+<div class="card">
+<div class="card-image">🏆</div>
+<div class="card-content">
+<small>HỌC TẬP</small>
+<h3>Vinh danh thành tích</h3>
+<p>Ghi nhận những nỗ lực, tinh thần học tập
+và thành quả đáng tự hào.</p>
+</div>
+</div>
+<div class="card">
+<div class="card-image">🤝</div>
+<div class="card-content">
+<small>ĐOÀN KẾT</small>
+<h3>Hoạt động tập thể</h3>
+<p>Cùng nhau tham gia các phong trào,
+xây dựng tập thể đoàn kết và vững mạnh.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="gallery">
+<div class="heading">
+<small>PHOTO LIBRARY</small>
+<h2>Thư viện hình ảnh</h2>
+<p>Lưu giữ những khoảnh khắc đáng nhớ.</p>
+</div>
+<div class="gallery">
+<div>🏫</div>
+<div>📸</div>
+<div>🎓</div>
+<div>🎭</div>
+<div>🏐</div>
+<div>🌟</div>
+</div>
+</section>
+
+<section class="band" id="share">
+<div class="heading">
+<small>CONNECT & SHARE</small>
+<h2>Góc chia sẻ</h2>
+<p>Hãy gửi những câu chuyện và kỷ niệm của bạn.</p>
+</div>
+<div class="share">
+<form id="postForm">
+<input id="name" placeholder="Họ tên hoặc lớp" required>
+<input id="title" placeholder="Tiêu đề bài viết" required>
+<textarea id="content" placeholder="Nội dung chia sẻ..." required></textarea>
+<button type="submit">ĐĂNG BÀI ↗</button>
+</form>
+<div id="posts"></div>
+</div>
+</section>
+
+<footer>
+<h3 style="color:#72d5ff">THPT LÊ DUẨN</h3>
+<p>Tri thức – Bản lĩnh – Ước mơ</p>
+<p>Website giới thiệu và lưu giữ những khoảnh khắc học đường.</p>
+<p style="margin-top:15px">© 2026 THPT Lê Duẩn</p>
+</footer>
+
+<script>
+const form=document.getElementById('postForm');
+const posts=document.getElementById('posts');
+
+function showPosts(){
+let data=JSON.parse(localStorage.getItem('schoolPosts')||'[]');
+posts.innerHTML='';
+data.forEach(p=>{
+let div=document.createElement('div');
+div.className='post';
+let h=document.createElement('h3');
+h.textContent=p.title;
+let small=document.createElement('small');
+small.textContent='✦ '+p.name;
+let para=document.createElement('p');
+para.textContent=p.content;
+div.append(h,small,para);
+posts.appendChild(div);
+});
+}
+
+form.addEventListener('submit',function(e){
+e.preventDefault();
+let data=JSON.parse(localStorage.getItem('schoolPosts')||'[]');
+data.unshift({
+name:document.getElementById('name').value,
+title:document.getElementById('title').value,
+content:document.getElementById('content').value
+});
+localStorage.setItem('schoolPosts',JSON.stringify(data));
+form.reset();
+showPosts();
+alert('Đăng bài thành công!');
+});
+showPosts();
+</script>
+
+</body>
+  </html>
+  
